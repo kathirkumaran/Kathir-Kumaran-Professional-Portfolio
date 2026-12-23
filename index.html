@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kathir Kumaran S — Aspiring Software Developer and CSE (AI & ML) undergraduate portfolio.">
+  <meta name="theme-color" content="#080d1c">
+  <title>Kathir Kumaran S | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="logo" href="#home"><span class="logo-mark">K</span><span id="nav-name">KATHIR<span class="accent">.</span></span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certificates</a><a href="#contact" class="nav-cta">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PORTFOLIO · 2026</div>
+        <p class="hello">Hello, I'm</p>
+        <h1 id="hero-name">Kathir Kumaran S<span class="accent">.</span></h1>
+        <h2 id="hero-role">Aspiring Software Developer</h2>
+        <p class="hero-degree" id="hero-degree"></p>
+        <p class="hero-summary" id="hero-summary"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="assets/Kathir-Kumaran-Resume.pdf" download="Kathir-Kumaran-Resume.pdf">Download Resume ↓</a>
+          <a class="button button-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="social-row" id="social-links"></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="photo-frame"><img src="assets/profile-photo.png" alt="Professional portrait of Kathir Kumaran" class="profile-photo"></div>
+        <div class="photo-caption"><span class="caption-dot"></span><span id="photo-caption">CSE · AI & ML</span></div>
+        <div class="float-chip chip-top">✦ Curious mind</div>
+        <div class="float-chip chip-bottom">⌘ Build · Learn · Grow</div>
+      </div>
+      <a class="scroll-hint" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-head"><p class="section-kicker">01 / INTRODUCTION</p><h2>A little <span class="accent">about me</span></h2></div>
+      <div class="about-grid">
+        <div class="about-lead"><span class="quote-mark">“</span><p id="about-text"></p></div>
+        <div class="about-side">
+          <div class="mini-card"><span class="mini-icon">⌁</span><div><strong>Problem solving</strong><p>Building strong foundations in algorithms and core computer science.</p></div></div>
+          <div class="mini-card"><span class="mini-icon">✳</span><div><strong>Continuous learning</strong><p>Exploring software development, backend engineering and applied AI.</p></div></div>
+          <div class="mini-card"><span class="mini-icon">◎</span><div><strong>Collaboration</strong><p>Learning through individual and team-based academic projects.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-head"><p class="section-kicker">02 / TOOLKIT</p><h2>Skills & <span class="accent">technologies</span></h2><p class="section-desc">Technologies and concepts from my current learning journey.</p></div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-head"><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects & <span class="accent">topics</span></h2><p class="section-desc">Academic project areas listed in my resume. Descriptions are editable drafts—replace them with your actual features and outcomes.</p></div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-head"><p class="section-kicker">04 / ACADEMIC JOURNEY</p><h2>Education <span class="accent">& learning</span></h2></div>
+      <div class="timeline" id="education-list"></div>
+    </section>
+
+    <section class="section container" id="certifications">
+      <div class="section-head"><p class="section-kicker">05 / MILESTONES</p><h2>Certifications <span class="accent">& achievements</span></h2><p class="section-desc">A selection of courses and credentials listed in my resume.</p></div>
+      <div class="cert-grid" id="cert-grid"></div>
+    </section>
+
+    <section class="section container" id="activities">
+      <div class="section-head"><p class="section-kicker">06 / BEYOND THE CLASSROOM</p><h2>Workshops <span class="accent">& activities</span></h2></div>
+      <div class="activity-list" id="activity-list"></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="section-kicker">07 / LET'S CONNECT</p>
+        <h2>Have an opportunity<br>or an idea? <span class="accent">Let's talk.</span></h2>
+        <p>I'm interested in learning opportunities, software development internships and collaborative projects.</p>
+        <a class="button button-primary" id="email-button" href="mailto:kathirkumaran70@gmail.com">Send an email ↗</a>
+        <div class="contact-details" id="contact-details"></div>
+        <footer>© <span id="year"></span> <span id="footer-name"></span>. Designed & built with curiosity.</footer>
+      </div>
+    </section>
+  </main>
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

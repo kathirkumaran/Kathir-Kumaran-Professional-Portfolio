@@ -1,0 +1,1 @@
+Optional: add your genuine certificate image files here. The current website lists certificate details as editable text in content.js.
