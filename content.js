@@ -6,7 +6,7 @@ window.PORTFOLIO = {
   "location": "Ramco Institute of Technology, Rajapalayam",
   "email": "kathirkumaran70@gmail.com",
   "phone": "+91 7339334205",
-  "github": "https://github.com/kathir70",
+  "github": "https://github.com/kathirkumaran",
   "linkedin": "https://www.linkedin.com/in/kathir-kumaran/",
   "leetcode": "https://leetcode.com/u/kathirkumaran",
   "summary": "Second-year CSE (AI & ML) undergraduate at Ramco Institute of Technology with programming knowledge in C++, Python and Java. Familiar with full-stack development, data structures and AI fundamentals through individual and collaborative projects. Interested in software development internships, backend engineering and applied AI.",
