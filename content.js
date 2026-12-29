@@ -16,7 +16,7 @@ window.PORTFOLIO = {
       "title": "B.E. Computer Science and Engineering (AI & ML)",
       "institution": "Ramco Institute of Technology, Rajapalayam",
       "period": "2025–2029",
-      "result": "CGPA: 7.29/10 (Semester 2)"
+      "result": "CGPA: 7.45/10 (Semester 2)"
     },
     {
       "title": "Higher Secondary (Class XII)",
