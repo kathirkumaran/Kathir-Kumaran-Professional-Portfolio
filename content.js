@@ -8,7 +8,7 @@ window.PORTFOLIO = {
   "phone": "+91 7339334205",
   "github": "https://github.com/kathirkumaran",
   "linkedin": "https://www.linkedin.com/in/kathir-kumaran/",
-  "leetcode": "https://leetcode.com/u/kathirkumaran",
+  "leetcode": "https://leetcode.com/u/eSDsEy7SxS/",
   "summary": "Second-year CSE (AI & ML) undergraduate at Ramco Institute of Technology with programming knowledge in C++, Python and Java. Familiar with full-stack development, data structures and AI fundamentals through individual and collaborative projects. Interested in software development internships, backend engineering and applied AI.",
   "about": "I am a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy building practical software projects, exploring how intelligent systems work, and strengthening my programming and problem-solving skills. I am currently developing my foundations in full-stack development, backend technologies, data structures and AI fundamentals. I value continuous learning, collaboration and clear communication, and I am interested in opportunities where I can contribute, learn from experienced developers and grow as a software engineer.",
   "education": [
